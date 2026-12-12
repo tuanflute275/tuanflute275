@@ -168,16 +168,6 @@ fun_fact: "I love clean code and clean architecture 🧹"
 
 <br/>
 
-<!-- Snake -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tuanflute275/tuanflute275/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tuanflute275/tuanflute275/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/tuanflute275/tuanflute275/output/github-snake-dark.svg" />
-  </picture>
-</div>
-
-<br/>
 
 <!-- Connect -->
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> Let's Connect
