@@ -23,7 +23,7 @@
 <br/>
 
 <!-- About Me -->
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> About Me
+## 👨‍💻 About Me
 
 ```yaml
 name: Nguyen Van Tuan
@@ -43,7 +43,7 @@ fun_fact: "I love clean code and clean architecture 🧹"
 <br/>
 
 <!-- Tech Stack -->
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="28"> Tech Stack
+## 🛠️ Tech Stack
 
 <details open>
 <summary><b>🔙 Backend & Languages</b></summary>
@@ -141,7 +141,7 @@ fun_fact: "I love clean code and clean architecture 🧹"
 <br/>
 
 <!-- GitHub Stats -->
-## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="28"> GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tuanflute275&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=1f6feb&include_all_commits=true&count_private=true" />
@@ -170,7 +170,7 @@ fun_fact: "I love clean code and clean architecture 🧹"
 
 
 <!-- Connect -->
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> Let's Connect
+## 🤝 Let's Connect
 
 <div align="center">
   <a href="mailto:tuanflute275@gmail.com">
