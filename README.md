@@ -28,22 +28,16 @@
 ```yaml
 name: Nguyen Van Tuan
 role: .NET Developer (Backend / Full-stack)
-current_company: DATAHUB JSC - Data Service & Digital Transformation
-focus: National-scale Government Digital Services
-
-highlights:
-  - Tech Lead of DVCLT system (Ministry of Public Security)
-    → 1.2M+ interconnected birth records processed
-  - Tech Lead of National Open Data Portal
-    → 15 backend services, 4 web apps
-  - Participated in full lifecycle: design → develop → integrate → deploy → monitor
-  - Cross-agency integration: VNeID, Social Insurance, Ministry of Justice, National Portal
+interests:
+  - Building scalable backend systems & microservices
+  - Learning new technologies and best practices
+  - Open source contribution
 
 education:
   - Hanoi Open University — BSc Computer Science (ongoing)
   - BachKhoa-Aptech — Software Developer Program (2022-2025)
 
-fun_fact: "I deploy to the National Data Center at Hoa Lac 🏔️"
+fun_fact: "I love clean code and clean architecture 🧹"
 ```
 
 <br/>
@@ -143,47 +137,6 @@ fun_fact: "I deploy to the National Data Center at Hoa Lac 🏔️"
 | **Security** | Fortify, Trivy, Pentest remediation |
 
 </details>
-
-<br/>
-
-<!-- Architecture -->
-## <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="28"> Architecture & Patterns
-
-<div align="center">
-
-```
-┌────────────────────────────────────────────────────────────────┐
-│                    𝗔𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲 𝗕𝗹𝘂𝗲𝗽𝗿𝗶𝗻𝘁                      │
-├────────────────────────────────────────────────────────────────┤
-│                                                                │
-│   ┌──────────┐    ┌──────────┐    ┌──────────┐                │
-│   │ Angular  │    │  React   │    │ Next.js  │   Frontend     │
-│   └────┬─────┘    └────┬─────┘    └────┬─────┘                │
-│        │               │               │                       │
-│   ─────┴───────────────┴───────────────┴──────  API Gateway   │
-│                        │                                       │
-│        ┌───────────────┼───────────────┐                       │
-│   ┌────┴────┐    ┌─────┴────┐    ┌────┴─────┐                │
-│   │ Service │    │ Service  │    │ Service  │   Microservices │
-│   │  (CQRS) │    │  (CQRS)  │    │  (CQRS)  │   Clean Arch   │
-│   └────┬────┘    └─────┬────┘    └────┬─────┘                │
-│        │               │               │                       │
-│   ┌────┴───┐    ┌──────┴──┐    ┌──────┴──┐                    │
-│   │RabbitMQ│    │  Kafka  │    │  Redis  │      Messaging     │
-│   └────────┘    └─────────┘    └─────────┘                    │
-│                        │                                       │
-│   ┌────────┐    ┌──────┴──┐    ┌─────────┐                    │
-│   │ Oracle │    │SQL Server│   │   S3    │      Data Layer    │
-│   └────────┘    └─────────┘    └─────────┘                    │
-│                                                                │
-│   ┌─────────────────────────────────────────┐                  │
-│   │  OpenShift · Argo CD · Prometheus ·     │   Infrastructure│
-│   │  Grafana · Jaeger · OpenTelemetry       │                  │
-│   └─────────────────────────────────────────┘                  │
-└────────────────────────────────────────────────────────────────┘
-```
-
-</div>
 
 <br/>
 
