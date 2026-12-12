@@ -154,20 +154,6 @@ fun_fact: "I love clean code and clean architecture 🧹"
 
 <br/>
 
-<!-- Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tuanflute275&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb&hide_border=true" width="95%"/>
-</div>
-
-<br/>
-
-<!-- Trophy -->
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tuanflute275&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" width="90%" />
-</div>
-
-<br/>
-
 
 <!-- Connect -->
 ## 🤝 Let's Connect
